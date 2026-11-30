@@ -1,6 +1,5 @@
-package com.example.backend.domain.speaking; // ⭐️ SpeakingController와 동일해야 합니다.
+package com.example.backend.domain.speaking; 
 
-// API 응답 구조를 정의하는 클래스 (DTO)
 public class EvaluationResult {
     private final String transcribedText; // Whisper가 인식한 텍스트
     private final long score;             // 최종 발음 점수 (0-100)
