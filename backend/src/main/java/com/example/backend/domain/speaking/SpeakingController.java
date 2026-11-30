@@ -4,7 +4,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RequestPart; // ⭐️ RequestPart import 추가
+import org.springframework.web.bind.annotation.RequestPart; // RequestPart import 추가
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -16,10 +16,10 @@ import java.io.IOException;
 @RequestMapping("/api")
 public class SpeakingController {
 
-    private final WhisperService whisperService; // ⭐️ WhisperService로 변경
+    private final WhisperService whisperService; // WhisperService로 변경
 
     // 의존성 주입 (Dependency Injection)
-    public SpeakingController(WhisperService whisperService) { // ⭐️ WhisperService로 변경
+    public SpeakingController(WhisperService whisperService) { // WhisperService로 변경
         this.whisperService = whisperService;
     }
 
