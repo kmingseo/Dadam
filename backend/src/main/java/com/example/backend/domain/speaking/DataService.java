@@ -50,13 +50,11 @@ public class DataService {
             new Word(53L, "book", IMAGE_BASE_PATH + "/book.png", "en"),
             new Word(54L, "sách", IMAGE_BASE_PATH + "/book.png", "vi")
     );
-    // =================================================================
 
     private final List<Sentence> sentences = Arrays.asList(
             new Sentence(1L, "사과를 먹어요", "ko")
     );
-
-    // ======= Word 리스트 반환 메서드 (기존 유지) =======
+    
     public List<Word> getConsonants() {
         List<Word> list = new ArrayList<>();
         int id = 1;
