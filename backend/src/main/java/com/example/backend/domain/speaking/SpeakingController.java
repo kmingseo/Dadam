@@ -46,8 +46,7 @@ public class SpeakingController {
 
             // 3. 발음 평가 (Levenshtein 거리 계산 로직 복구)
             int distance = calculateLevenshteinDistance(transcribedText, targetWord);
-
-            // 점수 계산 로직 복구
+            
             int maxLength = Math.max(targetWord.length(), transcribedText.trim().replaceAll("\\s+", "").length());
             double score = maxLength == 0 ? 0 : 100.0 - (100.0 * (double)distance / maxLength);
 
@@ -78,9 +77,7 @@ public class SpeakingController {
 
         int n = str1.length();
         int m = str2.length();
-        // ... (나머지 Levenshtein 로직은 그대로 유지)
         int[][] dp = new int[n + 1][m + 1];
-        // ... (DP 계산 로직)
         for (int i = 0; i <= n; i++) dp[i][0] = i;
         for (int j = 0; j <= m; j++) dp[0][j] = j;
 
